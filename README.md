@@ -1,16 +1,47 @@
-## Hi there 👋
+Hi, I'm Farid! 👋
 
-<!--
-**faaridx7/faaridx7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Third-year Information Technology student at Azerbaijan Technical University.
 
-Here are some ideas to get you started:
+🔐 Aspiring Cybersecurity Professional
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+👨‍💻 About Me
+
+Interested in Cybersecurity and Ethical Hacking.
+
+Currently learning Linux and Computer Networking.
+
+Exploring Python and cybersecurity fundamentals.
+
+Enjoy solving technical problems and learning new technologies.
+
+🛠️ Technologies & Tools
+
+Linux
+
+Python
+
+SQL
+
+Git & GitHub
+
+Computer Networking
+
+📚 Currently Learning
+
+Linux Fundamentals
+
+Networking Fundamentals
+
+Cybersecurity
+
+Ethical Hacking
+
+🎯 My Goals
+
+Build a strong foundation in Cybersecurity.
+
+Improve my practical technical skills.
+
+Participate in CTF challenges.
+
+Become a Cybersecurity Professional.
